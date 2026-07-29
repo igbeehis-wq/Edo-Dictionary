@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Ẹmwẹ Ẹdo — Edo Dictionary</title>
+<meta name="description" content="A searchable Edo–English dictionary." />
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;1,9..144,500&family=Source+Sans+3:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<header class="site-header">
+  <div class="header-inner">
+    <div class="brand">
+      <span class="brand-mark" aria-hidden="true">◆</span>
+      <span class="brand-name">Ẹmwẹ Ẹdo</span>
+    </div>
+    <nav class="site-nav">
+      <a href="#" class="active">Dictionary</a>
+      <a href="#" class="disabled" title="Coming soon">Grammar</a>
+      <a href="#" class="disabled" title="Coming soon">Culture &amp; essays</a>
+      <a href="#" class="disabled" title="Coming soon">Contribute</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="hero">
+    <p class="eyebrow">A living record, compiled by hand</p>
+    <h1>The Edo Dictionary</h1>
+    <p class="hero-sub">Search <span id="total-count">10,031</span> words, phrases, and meanings from the Edo language.</p>
+
+    <div class="search-wrap">
+      <svg class="search-icon" viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="11" cy="11" r="7" stroke="currentColor" stroke-width="2"/><line x1="21" y1="21" x2="16.65" y2="16.65" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+      <input id="search-input" type="text" placeholder="Search a word, or its English meaning…" autocomplete="off" />
+    </div>
+
+    <div class="letter-nav" id="letter-nav" aria-label="Browse by letter"></div>
+  </section>
+
+  <section class="results-area">
+    <p class="results-count" id="results-count"></p>
+    <div class="entry-list" id="entry-list"></div>
+    <button class="load-more" id="load-more" hidden>Show more words</button>
+  </section>
+</main>
+
+<div class="entry-modal" id="entry-modal" hidden>
+  <div class="entry-modal-backdrop" id="modal-backdrop"></div>
+  <div class="entry-modal-card" role="dialog" aria-modal="true">
+    <button class="modal-close" id="modal-close" aria-label="Close">×</button>
+    <div id="modal-content"></div>
+  </div>
+</div>
+
+<footer class="site-footer">
+  <p>Compiled from the manuscript of a family dictionary. Entries marked <span class="badge unverified small">unverified</span> are awaiting review — if you speak Edo and can help, <a href="#" class="disabled">get in touch</a>.</p>
+</footer>
+
+<script src="app.js"></script>
+</body>
+</html>
